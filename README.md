@@ -20,3 +20,9 @@ A financial institution needs to improve its loan approval process. The current 
 * **Data Integrity:** Eliminated data leakage by dropping post-origination columns (e.g., `total_pymnt`, `recoveries`) prior to model training.
 * **Validation Strategy:** Utilized a strict time-based split (Train: 2013-2014, Test: 2015) rather than random splitting to mimic real-world deployment and prevent temporal leakage.
 * **Class Imbalance:** Applied `scale_pos_weight` and `class_weight='balanced'` to force models to heavily penalize False Negatives (missed defaults).
+
+## Visual Outputs
+![Default Rate by Grade](output/01_default_rate_by_grade.png)
+![XGBoost ROC Curve](output/02_xgb_roc_curve.png)
+![Profit Curve by Decision Threshold](output/xgboost_profit_curve.png)
+![LGD Sensitivity](output/03_lgd_sensitivity.png)
